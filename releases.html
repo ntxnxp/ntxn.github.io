@@ -1,44 +1,64 @@
+
 <html lang="en">
-    <head>
-        <title>####################</title>
-        <link rel="stylesheet" href="stylestart.css">
-        <script>
-          const bchar = "\u2800";
-          const tabwidth = 20;
-          const speed = 50;
-          let position = 0;
-          let direction = 1;
-          
-          setInterval(() => {
-            document.title = bchar.repeat(position) + "releases";
-            position += direction;
-            if (position === tabwidth || position === 0) {
-              direction *= -1;
-            }
-          }, speed);
-        </script>
-    </head>
+<head>
+    <title>####################</title>
+    <link rel="stylesheet" href="stylestart.css">
+
+    <script>
+      const bchar = "\u2800";
+      const tabwidth = 20;
+      const speed = 50;
+      let position = 0;
+      let direction = 1;
+
+      setInterval(() => {
+        document.title = bchar.repeat(position) + "releases";
+        position += direction;
+        if (position === tabwidth || position === 0) {
+          direction *= -1;
+        }
+      }, speed);
+    </script>
+</head>
+
 
 <body>
-  <main>
-    <h1>releases</h1>
-    <h2 style="text-align: left;">singles</h2>
-    first glow first serve
-    <br>
-    <br>
-    <a href="releases/singles/firstglowfirstserve.html"><img width="50%" src="img/releases/singles/firstglowfirstserve.webp"></a>
-    <br>
-    <br>
-    <br>
-    <a style="text-decoration:none;color: #42bbff;" href="index.html">
-      return
-    </a>
-  </main>
+
+  <div class="content-container">
+    <main>
+      <h1>releases</h1>
+
+      <h2 style="text-align: left;">singles</h2>
+
+      axiom
+      <br><br>
+
+      <a href="releases/singles/axiom.html">
+        <img width="25%" src="img/releases/singles/axiom.webp">
+      </a>
+
+      <br><br><br>
+
+      first glow first serve
+      <br><br>
+
+      <a href="releases/singles/firstglowfirstserve.html">
+        <img width="25%" src="img/releases/singles/firstglowfirstserve.webp">
+      </a>
+
+      <br><br><br>
+
+      <a style="text-decoration:none;color: #42bbff;" href="index.html">
+        return
+      </a>
+    </main>
+  </div>
 
   <footer class="footer">
     <div style="font-size: 50%;color: #aaaaaa;">
       © 2026 ulica
     </div>
+
     <div class="ft-links">
       <a href="about.html">about</a>
       <a style="color: #aaaaaa;" href="releases.html">releases</a>
@@ -47,4 +67,7 @@
       <a href="mailto:ulica1official@gmail.com">contact</a>
     </div>
   </footer>
+
 </body>
+
+</html>

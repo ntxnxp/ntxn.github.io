@@ -1,0 +1,76 @@
+<html lang="en">
+    <head>
+        <title>####################</title>
+        <link rel="stylesheet" href="stylestart.css">
+        <script>
+          const bchar = "\u2800";
+          const tabwidth = 20;
+          const speed = 50;
+          let position = 0;
+          let direction = 1;
+          
+          setInterval(() => {
+            document.title = bchar.repeat(position) + "axiom";
+            position += direction;
+            if (position === tabwidth || position === 0) {
+              direction *= -1;
+            }
+          }, speed);
+        </script>
+    </head>
+
+<body>
+  <main>
+    <h1>axiom</h1>
+    
+    <br>
+    <br>
+    <a href="about:blank"><img width="50%" src="axiom.webp"></a>
+    <br>
+    <br>
+    <a style="text-decoration:none;color: #1dd05d;" href="https://open.spotify.com/album/7sQIjgTbgHORqw4gZsgMi7">
+      spotify
+    </a>
+    |
+    <a style="text-decoration:none;color: #f75200;" href="https://soundcloud.com/ulica1/axiom">
+      soundcloud
+    </a>
+    |
+    <a style="text-decoration:none;color: #4694a7;" href="https://ulica1.bandcamp.com/track/axiom">
+      bandcamp
+    </a>
+    |
+    <a style="text-decoration:none;color: #f12139;" href="about:blank">
+      apple music
+    </a>
+    |
+    <a style="text-decoration:none;color: #000000;" href="about:blank">
+      tidal
+    </a>
+    <br>
+    <br>
+    <!-- <h2 style="text-align: right;">credits</h2> -->
+    <div style="text-align: right;">
+      written by : ulica<br>
+      produced by : ulica<br>
+      mix / master by : ulica<br>
+    </div>
+    <br>
+    <a style="text-decoration:none;color: #42bbff;" href="../../releases.html">
+      return
+    </a>
+  </main>
+
+  <footer class="footer">
+    <div style="font-size: 50%;color: #aaaaaa;">
+      © 2026 ulica
+    </div>
+    <div class="ft-links">
+      <a href="about.html">about</a>
+      <a style="color: #aaaaaa;" href="releases.html">releases</a>
+      <a href="streaming.html">streaming</a>
+      <a href="links.html">links</a>
+      <a href="mailto:ulica1official@gmail.com">contact</a>
+    </div>
+  </footer>
+</body>
